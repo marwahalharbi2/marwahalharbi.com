@@ -144,5 +144,6 @@ footer.site { border-top: 1px solid var(--line); padding: 22px 0; font-size: 0.8
 .i-orcid { fill: #A6CE39; }
 .i-linkedin { fill: #0A66C2; }
 .i-github { fill: #181717; }
+.i-tiktok { fill: #000000; }
 footer .credit { float: right; font-size: 0.8rem; }
 footer .credit a { color: var(--muted); }
