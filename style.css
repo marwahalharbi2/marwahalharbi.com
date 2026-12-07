@@ -149,3 +149,9 @@ footer .credit { float: right; font-size: 0.8rem; }
 footer .credit a { color: var(--muted); }
 .profile .place { display: flex; align-items: center; gap: 6px; }
 .i-pin { fill: var(--accent); width: 0.95em; height: 0.95em; }
+
+/* About me photo squares */
+.gallery { display: flex; flex-wrap: wrap; gap: 14px; margin: 6px 0 10px; }
+.gallery figure { margin: 0; width: 160px; }
+.gallery img { width: 160px; height: 160px; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; }
+.gallery figcaption { font-size: 0.8rem; color: var(--muted); margin-top: 4px; line-height: 1.3; }
