@@ -151,7 +151,7 @@ footer .credit a { color: var(--muted); }
 .i-pin { fill: var(--accent); width: 0.95em; height: 0.95em; }
 
 /* About me photo squares */
-.gallery { display: flex; flex-wrap: wrap; gap: 14px; margin: 6px 0 10px; }
-.gallery figure { margin: 0; width: 160px; }
-.gallery img { width: 160px; height: 160px; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; }
-.gallery figcaption { font-size: 0.8rem; color: var(--muted); margin-top: 4px; line-height: 1.3; }
+.gallery { display: flex; flex-wrap: nowrap; gap: 10px; margin: 6px 0 10px; }
+.gallery figure { margin: 0; width: 110px; flex: 0 0 110px; }
+.gallery img { width: 110px; height: 110px; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; }
+.gallery figcaption { font-size: 0.72rem; color: var(--muted); margin-top: 3px; line-height: 1.25; }
