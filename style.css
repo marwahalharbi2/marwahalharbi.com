@@ -79,6 +79,8 @@ ul.plain li:last-child { border-bottom: 0; }
 .card h3 { margin-top: 0; }
 .card .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 0; }
 .abstract { font-size: 0.95rem; }
+.card .cite { font-size: 0.92rem; color: var(--muted); }
+.card .cite b { color: var(--ink); }
 button.more {
   background: none; border: 0; padding: 0; margin: 0; cursor: pointer;
   font: inherit; color: var(--accent); font-weight: 600;
