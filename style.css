@@ -61,6 +61,7 @@ p { margin: 0 0 14px; }
   display: flex; align-items: center; justify-content: center;
   color: var(--accent); font-size: 2.6rem; font-weight: 700;
 }
+img.photo { width: 160px; object-fit: cover; }
 .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
 .links a {
   display: inline-block; padding: 6px 14px; border: 1px solid var(--line);
@@ -92,7 +93,7 @@ ol.pubs { padding-left: 22px; margin: 0; }
 ol.pubs li { margin-bottom: 16px; }
 .tag {
   display: inline-block; font-size: 0.75rem; padding: 1px 8px; border-radius: 10px;
-  background: var(--soft); border: 1px solid var(--line); color: var(--muted); margin-right: 6px;
+  background: var(--soft); border: 1px solid var(--accent); color: var(--accent); font-weight: 600; margin-right: 6px;
 }
 .pub-links a { font-size: 0.9rem; margin-right: 12px; }
 
