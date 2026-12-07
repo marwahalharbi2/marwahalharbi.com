@@ -78,6 +78,12 @@ ul.plain li:last-child { border-bottom: 0; }
 }
 .card h3 { margin-top: 0; }
 .card .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 0; }
+.abstract { font-size: 0.95rem; }
+button.more {
+  background: none; border: 0; padding: 0; margin: 0; cursor: pointer;
+  font: inherit; color: var(--accent); font-weight: 600;
+}
+button.more:hover { text-decoration: underline; }
 
 /* Publications */
 ol.pubs { padding-left: 22px; margin: 0; }

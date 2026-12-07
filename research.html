@@ -27,32 +27,32 @@
 
     <div class="card">
       <h3>SAFE: semantic-aware evaluation of LLM outputs</h3>
-      <p>Exact-match scoring marks an LLM wrong when it gives a correct answer in different words. SAFE is a flexible evaluation framework that compares outputs by meaning, so correct but differently worded answers receive credit.</p>
+      <p class="abstract">Large Language Models (LLMs) have improved aspect-based sentiment analysis (ABSA) performance. Still, their flexible language generation introduces challenges for evaluation, as existing metrics rely on exact string matching and fail to capture semantic equivalence.<span class="rest"> This paper addresses this gap by proposing a semantic-based evaluation metric for ABSA outputs, designed to assess predictions that are semantically correct but lexically different fairly. The proposed metric, SAFE (semantic-aware flexible evaluation), measures similarity between predicted and actual quadruples to determine how closely their meanings align, even when expressed differently. The study employs five semantic similarity embedding techniques: MiniLM (embedding-based), E5 (instruction-tuned), GTR-T5 (generative representation), MPNet (Masked and Permuted Pre-trained Network), and SimCSE (Simple Contrastive Sentence Embedding) to quantify semantic alignment between predicted and reference quadruples and evaluate the effectiveness of SAFE under different similarity modelling approaches. Experimental results show that the implementations vary in sensitivity to paraphrasing, revealing that the main limitation lies not in the performance of generative-based models themselves, but in the inadequacy of traditional evaluation methods to capture their semantic correctness.</span></p>
       <p class="meta">MiTA 2026 (IEEE) · <a href="https://doi.org/10.1109/MITA69365.2026.11581671" target="_blank" rel="noopener">Paper</a> · <a href="https://github.com/marwahalharbi2/safe-paper4-mita2026" target="_blank" rel="noopener">Code</a> · <a href="https://doi.org/10.5281/zenodo.23486470" target="_blank" rel="noopener">Zenodo</a></p>
     </div>
 
     <div class="card">
       <h3>A hospitality dataset for quadruple aspect-based sentiment analysis</h3>
-      <p>Quad-ABSA extracts four elements from each opinion: the aspect, its category, the opinion words and the sentiment. I built and evaluated an annotated hospitality review dataset for this task.</p>
-      <p class="meta">WISE 2024 (Springer LNCS) · <a href="https://doi.org/10.1007/978-981-96-0579-8_8" target="_blank" rel="noopener">Paper</a></p>
+      <p class="abstract">Recent advances in Quadruple Aspect-Based Sentiment Analysis (Quad-ABSA) have heavily relied on datasets from SemEval challenges, which raises concerns regarding the generalizability of these models across diverse domains. This study addresses this limitation by introducing a novel dataset specifically tailored to the hospitality sector, offering a unique benchmark to evaluate Quad-ABSA models.<span class="rest"> Our experiments reveal a notable gap: while existing models perform well with SemEval datasets, they fail to maintain their effectiveness when applied to our new domain-specific dataset. This underperformance highlights the critical importance of understanding dataset nuances, including domain-specific characteristics and annotation quality, which significantly influence model performance and generalization. Our research highlights the necessity for broader evaluations of Quad-ABSA models, advocating for the development and utilization of diverse and high-quality datasets to ensure robust and versatile sentiment analysis solutions.</span></p>
+      <p class="meta">WISE 2024 (Springer LNCS) <span class="tag">CORE B</span> ·<a href="https://doi.org/10.1007/978-981-96-0579-8_8" target="_blank" rel="noopener">Paper</a></p>
     </div>
 
     <div class="card">
       <h3>LLMs for health-oriented hospitality reviews</h3>
-      <p>A modular pipeline that collects, annotates, models and evaluates reviews, demonstrated on a new health-oriented hospitality dataset. Off-the-shelf LLMs are benchmarked under both exact-match F1 and SAFE.</p>
+      <p class="abstract">Healthcare facilities generate large volumes of user-generated reviews carrying rich signal about patient experience and service quality, yet this feedback remains largely unstructured and underused for health-service improvement. This paper presents a modular pipeline for extracting fine-grained, decision-relevant insight from such reviews using Quadruple Aspect-Based Sentiment Analysis (Quad-ABSA), decomposing each review into aspect term, category, opinion term, and sentiment.<span class="rest"> The pipeline comprises six interchangeable stages: translation with automated quality assurance, data-driven aspect discovery, human and LLM annotation, model comparison, full-corpus extraction, and insight analysis. We instantiate it on 1,000 Russian-language healthcare facility reviews, deriving a reusable six-category aspect taxonomy and constructing a human gold standard against which three off-the-shelf large language models (Mistral-Nemo-12B, GPT-5.5, and Claude) are benchmarked, with a balanced model (Mistral-Nemo) achieving the best SAFE-F1 and the three models exhibiting distinct precision/recall profiles. Recognising that exact-match scoring penalises semantically correct outputs, we evaluate under both exact-match F1 and SAFE, a semantic-aware metric previously introduced on tourism feedback. SAFE reveals a three- to eight-fold gap over exact match (SAFE-F1 up to 75.9 vs. exact-F1 8.5–19.5), showing that lexical metrics under-report extraction quality.</span></p>
       <p class="meta">HIS 2026 (Springer LNCS) · <a href="https://doi.org/10.1007/978-981-92-7708-7_12" target="_blank" rel="noopener">Paper</a> · <a href="https://github.com/marwahalharbi2/Quad-absa-his26" target="_blank" rel="noopener">Code</a> · <a href="https://doi.org/10.5281/zenodo.23680928" target="_blank" rel="noopener">Zenodo</a></p>
     </div>
 
     <div class="card">
       <h3>From reviews to curriculum insights</h3>
-      <p>A feasibility study using LLMs to analyse hospitality user-generated content and draw insights that can inform hospitality education.</p>
+      <p class="abstract">Aligning tourism and hospitality (T&amp;H) education with industry demands requires scalable analysis of customer experience, yet extracting structured knowledge from user-generated content (UGC) at scale remains an open AI challenge. This paper investigates whether ChatGPT-4o can perform Quadruple Aspect-Based Sentiment Analysis (Quad ABSA), jointly extracting aspect, category, opinion, and sentiment polarity, out of the box on 100 Saudi hospitality reviews.<span class="rest"> ChatGPT extracted all four elements correctly in 46% of cases, partially in 41%, and identified quadruples missed by human annotators in 6%. We then use the resulting categories, alongside the national ETEC Academic Standards, to audit 30 course specifications from Umm Al-Qura University's Hotel Management programme: 68% of courses show no correspondence with any guest-derived category, and guest-category alignment shows no consistent relationship with accreditation-standard alignment in this sample, revealing a substantial, previously undocumented curriculum gap. Judged by exact-match scoring, these results would appear only marginally sufficient for deployment, but we show this scoring systematically underestimates performance by treating partial matches as complete failures. This study establishes an initial feasibility baseline for applying LLMs to hospitality review analysis, demonstrates that even imperfect outputs carry actionable curriculum signal, and motivates semantics-aware evaluation and larger-scale, multi-institution replication as future work.</span></p>
       <p class="meta">ICID 2026 (Springer LNNS, in press)</p>
     </div>
 
     <div class="card">
       <h3>Survey of compound methods for aspect-based sentiment analysis</h3>
-      <p>A review of compound ABSA methods that identifies the gaps this PhD went on to address.</p>
-      <p class="meta">ADC 2023 (Springer LNCS) · <a href="https://doi.org/10.1007/978-3-031-47843-7_8" target="_blank" rel="noopener">Paper</a></p>
+      <p class="abstract">Aspect-Based Sentiment Analysis (ABSA) has emerged as a critical research area in natural language processing, facilitating a deeper understanding of user opinions and sentiments expressed in text. This review article comprehensively surveys the landscape of deep learning approaches in ABSA, focusing on triplet and quadruplet ABSA.<span class="rest"> We delve into the significance of ABSA in diverse domains and present an overview of the critical components and challenges associated with compound ABSA tasks. The review analyzes state-of-the-art models, encompassing pipeline-based and generative-based solutions. Comparative analysis demonstrates the advantages and limitations of these approaches, including their performance, generalizability, and efficiency. Additionally, we explore the domains and datasets used in ABSA research and highlight the crucial factors contributing to ABSA task solutions' effectiveness. This comprehensive review highlights current challenges and fosters further advancements in compound ABSA tasks.</span></p>
+      <p class="meta">ADC 2023 (Springer LNCS) <span class="tag">CORE B</span> ·<a href="https://doi.org/10.1007/978-3-031-47843-7_8" target="_blank" rel="noopener">Paper</a></p>
     </div>
   </div>
 </main>
@@ -60,5 +60,26 @@
 <footer class="site">
   <div class="wrap">© 2026 Marwah Alharbi · Melbourne, Australia</div>
 </footer>
+
+<script>
+  // Show the first two sentences of each abstract; "…" reveals the rest.
+  document.querySelectorAll('.abstract').forEach(function (p) {
+    var rest = p.querySelector('.rest');
+    if (!rest) return;
+    rest.hidden = true;
+    var btn = document.createElement('button');
+    btn.className = 'more';
+    btn.type = 'button';
+    btn.textContent = ' … read more';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.addEventListener('click', function () {
+      var open = rest.hidden;
+      rest.hidden = !open;
+      btn.textContent = open ? ' show less' : ' … read more';
+      btn.setAttribute('aria-expanded', String(open));
+    });
+    p.appendChild(btn);
+  });
+</script>
 </body>
 </html>
