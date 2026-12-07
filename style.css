@@ -155,3 +155,5 @@ footer .credit a { color: var(--muted); }
 .gallery figure { margin: 0; width: 110px; flex: 0 0 110px; }
 .gallery img { width: 110px; height: 110px; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); display: block; }
 .gallery figcaption { font-size: 0.72rem; color: var(--muted); margin-top: 3px; line-height: 1.25; }
+
+[hidden] { display: none !important; }
